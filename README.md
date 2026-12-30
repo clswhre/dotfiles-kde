@@ -1,6 +1,6 @@
 # .dotfiles
 
-My KDE Plasma, featuring two themes: **MaterialArch** and **DarkBlossom**.
+My KDE Plasma, featuring three themes: **MaterialArch**, **DarkBlossom** and **Cosmos**.
 
 ---
 
@@ -38,6 +38,22 @@ My KDE Plasma, featuring two themes: **MaterialArch** and **DarkBlossom**.
 
 ---
 
+### 3. Cosmos
+
+#### Wallpaper
+![Cosmos Wallpaper](Cosmos/Resources/solar-system.png)
+
+#### Desktop & Settings
+![Cosmos Desktop](Cosmos/assets/kde.png)
+
+#### Terminal Workflow
+![Cosmos Terminal](Cosmos/assets/kitty.png)
+
+#### Btop
+![Cosmos Btop](Cosmos/assets/btop.png)
+
+---
+
 ## ⚙️ Configuration
 
 **OS:** Arch x86_64\
@@ -51,6 +67,14 @@ My KDE Plasma, featuring two themes: **MaterialArch** and **DarkBlossom**.
 
 ```text
 .
+├── Cosmos
+│   ├── assets
+│   │   ├── btop.png
+│   │   ├── kde.png
+│   │   └── kitty.png
+│   └── Resources
+│       ├── Cosmos.colors
+│       └── solar-system.png
 ├── DarkBlossom
 │   ├── .config
 │   │   ├──.bashrc
